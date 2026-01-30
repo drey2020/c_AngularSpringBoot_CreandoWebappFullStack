@@ -1,0 +1,10 @@
+URL: https://www.udemy.com/course/angular-spring/
+
+-------------------- 
+INICIO: 30/01/2026
+FIN: 
+---------------------
+
+GITHUB: 
+NOTION: https://www.notion.so/Angular-Spring-Boot-Creando-Webapp-Full-Stack-2f8b726d8e2980bbb530c079e99a35fa
+
